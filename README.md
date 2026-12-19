@@ -23,7 +23,7 @@ This repository is the public showcase of EnergyFlowX: what it does today, how t
 2. [Fluid properties](#2-fluid-properties)
 3. [HVAC processes](#3-hvac-processes)
 4. [Duct and pipe sizing](#4-duct-and-pipe-sizing)
-5. [IFC Lens, BIM in the browser](#5-ifc-lens-bim-in-the-browser)
+5. [Elements, BIM in the browser](#5-elements-bim-in-the-browser)
 6. [Elements, sun, PV and wind on your model](#6-elements-sun-pv-and-wind-on-your-model)
 7. [EnergyFlowX in your AI assistant: the MCP server and the Claude plugin](#7-energyflowx-in-your-ai-assistant-the-mcp-server-and-the-claude-plugin)
 8. [Tables, knowledge and comparisons](#8-tables-knowledge-and-comparisons)
@@ -44,8 +44,7 @@ This repository is the public showcase of EnergyFlowX: what it does today, how t
 | [Fluid properties](https://energyflowx.com/fluid-properties) | 29 fluids in 8 groups, plus ice: full thermodynamic and transport property sets | Free, refrigerants and brines with a free account |
 | [HVAC processes](https://energyflowx.com/hvac-processes) | Air heating, air cooling with condensate, air mixing, AHU heat recovery, steam humidifier | Free, the steam humidifier with a free account |
 | [Duct and pipe sizing](https://energyflowx.com/hydraulics) | Multi-criteria sizing against generic and manufacturer series, with a heatmap of the whole series | Free |
-| [IFC Lens](https://energyflowx.com/ifc-lens) | An IFC model viewer that runs entirely in your browser: properties, sections, measuring, IDS, BCF | Free |
-| [Elements](https://energyflowx.com/elements) | Sun hours and shadows, wind, trees and B-rep modelling on your model, measured weather and PV yield | Free, weather and PV yield with a free account |
+| [Elements](https://energyflowx.com/elements) | An IFC model viewer that runs entirely in your browser (properties, sections, measuring, IDS, BCF), with sun hours and shadows, wind, trees and B-rep modelling on your model, measured weather and PV yield | Free, weather and PV yield with a free account |
 | [MCP server](https://energyflowx.com/mcp-server) and [Claude plugin](https://github.com/pjazdzyk/energy-flow-x-mcp) | The engine inside Claude and other AI assistants: properties, sizing, air handling and network solving | Free server without an account, members server with a free account |
 | [Knowledge base](https://energyflowx.com/knowledge) and [articles](https://energyflowx.com/articles) | The method, the validity range and the sources behind every calculator | Free |
 | [Comparison report](https://energyflowx.com/reports/validation) | Engine output set beside published reference values, property by property | Free |
@@ -132,9 +131,9 @@ EnergyFlowX is not affiliated with, sponsored by, or endorsed by these manufactu
 
 ---
 
-## 5. IFC LENS, BIM IN THE BROWSER
+## 5. ELEMENTS, BIM IN THE BROWSER
 
-**IFC Lens** (free) opens Industry Foundation Classes building models, the open BIM exchange standard maintained by buildingSMART, and parses and renders them on your device with WebAssembly and WebGL. Your IFC, DXF and image files are never uploaded to a server. It reads **IFC2x3, IFC4 and IFC4x3**, STEP parts as editable solids, and GLB, glTF, OBJ and STL meshes, and several models can be overlaid as separate disciplines.
+**Elements** (free) opens Industry Foundation Classes building models, the open BIM exchange standard maintained by buildingSMART, and parses and renders them on your device with WebAssembly and WebGL. Your IFC, DXF and image files are never uploaded to a server. It reads **IFC2x3, IFC4 and IFC4x3**, STEP parts as editable solids, and GLB, glTF, OBJ and STL meshes, and several models can be overlaid as separate disciplines.
 
 - **Structure and properties.** Browse the model by storey or by IFC class, read every property set and quantity as the file carries it, and search by expressID or GlobalId.
 - **Sections and views.** Quick section planes, saved section views and a 3D box crop, standard views and an orthographic camera.
@@ -144,19 +143,19 @@ EnergyFlowX is not affiliated with, sponsored by, or endorsed by these manufactu
 - **Site and surroundings.** Place the model on the map from its georeference, drape terrain under it, and import neighbouring buildings and trees, behind an explicit opt-in.
 - **Getting the work out.** Quantity takeoff to CSV, GLB, OBJ and STL export, screenshots and a viewport recorder.
 
-[<img src="assets/images/lens-measure.webp" alt="Several measurements taken on a model at once: a distance, a polygon area, an angle, a bounding volume and a probed point coordinate." style="width:100%;">](https://energyflowx.com/ifc-lens/knowledge/measuring)
+[<img src="assets/images/lens-measure.webp" alt="Several measurements taken on a model at once: a distance, a polygon area, an angle, a bounding volume and a probed point coordinate." style="width:100%;">](https://energyflowx.com/elements/knowledge/measuring)
 
-[<img src="assets/images/lens-ids-bcf.webp" alt="The IDS builder editing a specification: an entity applicability facet on IFCWALL, and a required Name attribute matching a regular expression." style="width:100%;">](https://energyflowx.com/ifc-lens/knowledge/ids-and-bcf)
+[<img src="assets/images/lens-ids-bcf.webp" alt="The IDS builder editing a specification: an entity applicability facet on IFCWALL, and a required Name attribute matching a regular expression." style="width:100%;">](https://energyflowx.com/elements/knowledge/ids-and-bcf)
 
-[<img src="assets/images/lens-work.webp" alt="A finding pinned to the model as an in-scene note, beside the colourise legend and the BCF issue panel it can be exported to." style="width:100%;">](https://energyflowx.com/ifc-lens/knowledge/projects-and-notes)
+[<img src="assets/images/lens-work.webp" alt="A finding pinned to the model as an in-scene note, beside the colourise legend and the BCF issue panel it can be exported to." style="width:100%;">](https://energyflowx.com/elements/knowledge/projects-and-notes)
 
-The manual is published as topic pages under [`/ifc-lens/knowledge`](https://energyflowx.com/ifc-lens/knowledge) and [`/elements/knowledge`](https://energyflowx.com/elements/knowledge).
+The manual is published as topic pages under [`/elements/knowledge`](https://energyflowx.com/elements/knowledge).
 
 ---
 
 ## 6. ELEMENTS, SUN, PV AND WIND ON YOUR MODEL
 
-**Elements** shares the scene and the models of IFC Lens and puts the building somewhere real, on a date, under a sun and in a wind. Entry is free. Measured weather and the photovoltaic yield model need a free account and run on our server. What leaves your device is listed in the [Privacy Policy](https://energyflowx.com/legal/privacy-policy).
+On the same scene and models, **Elements** puts the building somewhere real, on a date, under a sun and in a wind. Entry is free. Measured weather and the photovoltaic yield model need a free account and run on our server. What leaves your device is listed in the [Privacy Policy](https://energyflowx.com/legal/privacy-policy).
 
 - **Weather** (free account). A typical meteorological year for the site from PVGIS, or your own EPW file.
 - **Sun path, shadows and sun hours.** Live shadows through the day, sun hours on the ground and on building faces, an exposure score for PV siting, shade hours and an opt-in clear-sky irradiation, with values read at any point. A screening aid, not a check against any regulation.
@@ -224,7 +223,7 @@ The eleven free tools are read-only and idempotent. Inputs carry their units as 
 
 Most of EnergyFlowX is free and needs no account. A free account opens the rest. Which tools are free and which need an account may change over time.
 
-- **Free, no account:** humid and dry air, water and steam, natural gas, the process gases, the cryogens, the glycols, ice, Air Heating, Air Cooling, Air Mixing, AHU Heat Recovery, duct and pipe sizing, IFC Lens, Elements with sun, shadows, wind, trees and the Modeler, the free MCP server, the knowledge base and the comparison report.
+- **Free, no account:** humid and dry air, water and steam, natural gas, the process gases, the cryogens, the glycols, ice, Air Heating, Air Cooling, Air Mixing, AHU Heat Recovery, duct and pipe sizing, Elements with its IFC viewer, sun, shadows, wind, trees and the Modeler, the free MCP server, the knowledge base and the comparison report.
 - **Free account:** the refrigerants, the brines, the Steam Humidifier, property tables, measured weather and photovoltaic yield in Elements, and the members MCP server with the Hydronic tools.
 
 Register at [energyflowx.com](https://energyflowx.com/registration) and explore.
@@ -314,9 +313,9 @@ The IAPWS attribution, with the full list of the IAPWS documents EnergyFlowX use
 - **NIST AGA8 reference code** ([github.com/usnistgov/AGA8](https://github.com/usnistgov/AGA8)), developed by employees of the National Institute of Standards and Technology. Works of NIST employees are not subject to copyright protection in the United States, and NIST grants permission elsewhere on the terms of its notice. The GERG-2008 coefficients and the reducing and interaction parameters come from this code and are implemented in our own code. The model is the one of Kunz and Wagner (2012), cited in section 15.
 - **Sotiriadou S.G., Antoniadis K.D., Assael M.J., Martinek V., Huber M.L. (2025)**, *Correlation for the Viscosity of Methane from the Triple Point to 625 K and Pressures to 1000 MPa*, Int. J. Thermophys. 47(1), 18, [doi:10.1007/s10765-025-03690-7](https://doi.org/10.1007/s10765-025-03690-7), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: the correlation (Eqs. 1 to 6) is implemented in our own code for the methane viscosity, with the coefficients of Tables 3 to 5 taken into it. The text and layout of the paper are not reproduced.
 
-**Third-party open-source software.** The browser-based IFC Lens and Elements are built on the open-source [That Open Engine](https://github.com/ThatOpen/) BIM toolkit by That Open Company (MIT), the WebAssembly [web-ifc](https://github.com/ThatOpen/engine_web-ifc) parser (MPL-2.0), and **Three.js** (MIT). The Elements Modeler runs **Open CASCADE Technology**, the B-rep CAD kernel, compiled to WebAssembly and conveyed to the browser under LGPL-2.1 with the OCCT exception, by way of replicad-opencascadejs and opencascade.js (MIT build tooling).
+**Third-party open-source software.** The browser-based Elements is built on the open-source [That Open Engine](https://github.com/ThatOpen/) BIM toolkit by That Open Company (MIT), the WebAssembly [web-ifc](https://github.com/ThatOpen/engine_web-ifc) parser (MPL-2.0), and **Three.js** (MIT). The Elements Modeler runs **Open CASCADE Technology**, the B-rep CAD kernel, compiled to WebAssembly and conveyed to the browser under LGPL-2.1 with the OCCT exception, by way of replicad-opencascadejs and opencascade.js (MIT build tooling).
 
-The **IFC, IDS and BCF standards** are maintained by [buildingSMART International](https://www.buildingsmart.org/) (BCF used under CC BY-ND 4.0). The bundled demonstration model is the **PCERT Sample Scene** (IFC 4.0.2.1), © buildingSMART International, redistributed unmodified under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). **Map data, imagery and data services.** Elements and IFC Lens use the third-party sources below, each under its own licence. The full list, with each licence, credit line and how it is used, is published in section A.4 of [energyflowx.com/third-party-notices.txt](https://energyflowx.com/third-party-notices.txt), generated from the same list as the privacy policy.
+The **IFC, IDS and BCF standards** are maintained by [buildingSMART International](https://www.buildingsmart.org/) (BCF used under CC BY-ND 4.0). The bundled demonstration model is the **PCERT Sample Scene** (IFC 4.0.2.1), © buildingSMART International, redistributed unmodified under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). **Map data, imagery and data services.** Elements uses the third-party sources below, each under its own licence. The full list, with each licence, credit line and how it is used, is published in section A.4 of [energyflowx.com/third-party-notices.txt](https://energyflowx.com/third-party-notices.txt), generated from the same list as the privacy policy.
 
 - **OpenStreetMap** map tiles, Nominatim place search, and building and tree data through the public Overpass API, © OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright).
 - **Overture Maps** buildings, Overture Maps Foundation, [ODbL with CC BY 4.0 components](https://docs.overturemaps.org/attribution/).
