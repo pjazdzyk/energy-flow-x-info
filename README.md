@@ -7,7 +7,9 @@
 
 **EnergyFlowX** is a web platform for engineers. It computes thermophysical properties, air-handling processes and duct and pipe sizes, it opens and analyses IFC building models in the browser, and it brings the same engine into AI assistants through an MCP server and a Claude plugin. It is built for HVAC and MEP engineers, mechanical, chemical and process engineers, and the BIM coordinators and PV designers who work alongside them.
 
-[Open EnergyFlowX](https://energyflowx.com) · [MCP server](https://energyflowx.com/mcp-server) · [Claude plugin](https://github.com/pjazdzyk/energy-flow-x-mcp)
+[![Go to EnergyFlowX](https://img.shields.io/badge/VISIT-energyflowx.com-13ADF3?style=for-the-badge)](https://energyflowx.com) &nbsp;
+[![MCP server](https://img.shields.io/badge/MCP-server-1E2A44?style=for-the-badge)](https://energyflowx.com/mcp-server) &nbsp;
+[![Claude plugin](https://img.shields.io/badge/Claude-plugin-4C9A2A?style=for-the-badge)](https://github.com/pjazdzyk/energy-flow-x-mcp)
 
 This repository is the public showcase of EnergyFlowX: what it does today, how to reach it, and the reference comparisons you can run yourself. The product itself lives at [energyflowx.com](https://energyflowx.com).
 
@@ -140,12 +142,12 @@ Start with your own model, open the ready-made café pavilion scene, or follow t
 - **Colours, notes and issues.** Colour by class, storey, MEP system, property, quantity or a list of GUIDs. Reuse colour layers, pin notes to the model, and exchange issues as BCF.
 - **Measuring.** Snap distances, areas, angles and point coordinates to the model. Click an element to read its volume. Use Metric or Imperial. Completed measurements save with the project, including their values and positions.
 - **IDS checks.** Check a model against an IDS file, or write specifications in the IDS Builder.
-- **Site and surroundings.** Set the model location, add a map and terrain, and import Overture buildings after consent. OpenStreetMap building import is switched off. Surveyed trees are available in England from Environment Agency LiDAR.
+- **Site and surroundings.** Set the model location, add a map and terrain, and import Overture buildings after consent. Surveyed trees are available in England from Environment Agency LiDAR.
 - **Save, undo and export.** Save the study as an .efx project, with model files embedded when needed. Undo and redo changes in one history. Export quantities to CSV and geometry to GLB, OBJ or STL, take screenshots, or record the viewport.
 
 [<img src="assets/images/elements-models.webp" alt="The example café pavilion and its roof panels, with example-pavilion.ifc and 129 elements listed in the Models panel." width="1600">](assets/images/elements-models.webp)
 
-The example pavilion and its 18-panel roof array share the [Models inventory](https://energyflowx.com/elements/knowledge/formats). Select a picture to open it at full size.
+The example pavilion with its 18-panel roof array, and the [Models panel](https://energyflowx.com/elements/knowledge/formats) that lists what is in the scene. Select a picture to open it at full size.
 
 | [Measuring](https://energyflowx.com/elements/knowledge/measuring) | [IDS check](https://energyflowx.com/elements/knowledge/ids-and-bcf) |
 |---|---|
@@ -181,21 +183,17 @@ Select a picture to open it at full size.
 | [<img src="assets/images/elements-sun-hours.webp" alt="The pavilion, park ground and surveyed trees coloured by sun hours on a shared 0 to 16.5 hour scale." width="800">](assets/images/elements-sun-hours.webp) | [<img src="assets/images/elements-shadows.webp" alt="Afternoon shadows from the pavilion and surveyed trees, with the Solar Study set to 21 May 2026 at 16:00." width="800">](assets/images/elements-shadows.webp) |
 | Hampstead Heath, 21 June 2026, in 15-minute steps. | Hampstead Heath, 21 May 2026 at 16:00, Europe/London. |
 
-Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL), Overture Maps Foundation and its sources. LiDAR © Environment Agency copyright and/or database right 2022. All rights reserved. Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
-
 | [Photovoltaics](https://energyflowx.com/elements/knowledge/pv) | [Wind](https://energyflowx.com/elements/knowledge/wind) |
 |---|---|
 | [<img src="assets/images/elements-pv.webp" alt="The selected roof array and its settings: 3 rows, 6 columns, 15-degree tilt and 180-degree azimuth." width="800">](assets/images/elements-pv.webp) | [<img src="assets/images/elements-wind.webp" alt="A vertical wind-speed field and flow streaks behind the pavilion, with its roof wake and a 0 to 15 m/s legend." width="800">](assets/images/elements-wind.webp) |
 | Set the roof array geometry before calculating yield. | Experimental flow preview with a 10 m/s inlet at 10 m height. |
-
-Wind picture: map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL), Overture Maps Foundation and its sources. LiDAR © Environment Agency copyright and/or database right 2022. All rights reserved. Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
 
 | [Trees](https://energyflowx.com/elements/knowledge/vegetation) | [Modeler](https://energyflowx.com/elements/knowledge/modeler) |
 |---|---|
 | [<img src="assets/images/elements-trees.webp" alt="Seven planted trees beside the pavilion: five in a row at 5 m spacing and two singles, with surveyed trees beyond them." width="800">](assets/images/elements-trees.webp) | [<img src="assets/images/elements-modeler.webp" alt="A drawn box in front of the pavilion, with its top face selected after a 2 m pull and Push / Pull controls visible." width="800">](assets/images/elements-modeler.webp) |
 | Plant a line of trees or place them one by one. | Pull a face to change the solid directly in the scene. |
 
-Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL), Overture Maps Foundation and its sources. LiDAR © Environment Agency copyright and/or database right 2022. All rights reserved. Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+Pictures in this section: map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL), Overture Maps Foundation and its sources. LiDAR © Environment Agency copyright and/or database right 2022. All rights reserved. Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
 
 The solar [reference comparisons](reference-comparisons/elements/solar_module) include scenes, data and scripts you can run.
 
@@ -343,7 +341,7 @@ The **IFC, IDS and BCF standards** are maintained by [buildingSMART Internationa
 
 **Map data, imagery and data services.** Elements uses the third-party sources below, each under its own licence. The full list, with each licence, credit line and how it is used, is published in section A.4 of [energyflowx.com/third-party-notices.txt](https://energyflowx.com/third-party-notices.txt), generated from the same list as the privacy policy.
 
-- **OpenStreetMap** map tiles and Nominatim place search, © OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright). Building import through Overpass is currently switched off.
+- **OpenStreetMap** map tiles and Nominatim place search, © OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright).
 - **Overture Maps** buildings, Overture Maps Foundation, [ODbL with CC BY 4.0 components](https://docs.overturemaps.org/attribution/).
 - **Terrain Tiles** by Mapzen, a Linux Foundation project, from the AWS Registry of Open Data, built from USGS, NOAA, Copernicus EU-DEM and further [national sources](https://github.com/tilezen/joerd/blob/master/docs/attribution.md), relayed by our server.
 - **swissALTI3D** terrain, © swisstopo, read by our server.
