@@ -7,9 +7,7 @@
 
 **EnergyFlowX** is a web platform for engineers. It computes thermophysical properties, air-handling processes and duct and pipe sizes, it opens and analyses IFC building models in the browser, and it brings the same engine into AI assistants through an MCP server and a Claude plugin. It is built for HVAC and MEP engineers, mechanical, chemical and process engineers, and the BIM coordinators and PV designers who work alongside them.
 
-[![Go to EnergyFlowX](https://img.shields.io/badge/VISIT-energyflowx.com-13ADF3?style=for-the-badge)](https://energyflowx.com) &nbsp;
-[![MCP server](https://img.shields.io/badge/MCP-server-1E2A44?style=for-the-badge)](https://energyflowx.com/mcp-server) &nbsp;
-[![Claude plugin](https://img.shields.io/badge/Claude-plugin-4C9A2A?style=for-the-badge)](https://github.com/pjazdzyk/energy-flow-x-mcp)
+[Open EnergyFlowX](https://energyflowx.com) · [MCP server](https://energyflowx.com/mcp-server) · [Claude plugin](https://github.com/pjazdzyk/energy-flow-x-mcp)
 
 This repository is the public showcase of EnergyFlowX: what it does today, how to reach it, and the reference comparisons you can run yourself. The product itself lives at [energyflowx.com](https://energyflowx.com).
 
@@ -133,44 +131,71 @@ EnergyFlowX is not affiliated with, sponsored by, or endorsed by these manufactu
 
 ## 5. ELEMENTS, BIM IN THE BROWSER
 
-**Elements** (free) opens Industry Foundation Classes building models, the open BIM exchange standard maintained by buildingSMART, and parses and renders them on your device with WebAssembly and WebGL. Your IFC, DXF and image files are never uploaded to a server. It reads **IFC2x3, IFC4 and IFC4x3**, STEP parts as editable solids, and GLB, glTF, OBJ and STL meshes, and several models can be overlaid as separate disciplines.
+**Elements** is one browser app for model work and site studies. It opens Industry Foundation Classes (IFC) building models, the open BIM exchange standard maintained by buildingSMART. WebAssembly and WebGL parse and render the model on your device. Your IFC, DXF and image files are not uploaded. Weather and PV send the inputs described in the [Privacy Policy](https://energyflowx.com/legal/privacy-policy).
 
-- **Structure and properties.** Browse the model by storey or by IFC class, read every property set and quantity as the file carries it, and search by expressID or GlobalId.
-- **Sections and views.** Quick section planes, saved section views and a 3D box crop, standard views and an orthographic camera.
-- **Colour by data.** Colour by class, storey, MEP system, property, quantity or a list of GUIDs, with reusable layers.
-- **Measuring.** Distance, area, angle and point coordinates, snapped to the model, and element volume read from a click on the element, in Metric or Imperial.
-- **IDS and BCF.** Check a model against an IDS file, write your own specifications in the IDS Builder, and exchange issues as BCF.
-- **Site and surroundings.** Place the model on the map from its georeference, drape terrain under it, and import neighbouring buildings and trees, behind an explicit opt-in.
-- **Getting the work out.** Quantity takeoff to CSV, GLB, OBJ and STL export, screenshots and a viewport recorder.
+Start with your own model, open the ready-made café pavilion scene, or follow the guided tutorial at Hampstead Heath in London. The tutorial takes you from the model and its surroundings to sun hours, roof panels and a saved project. You can stop and continue later, or restart from Help.
 
-[<img src="assets/images/lens-measure.webp" alt="Several measurements taken on a model at once: a distance, a polygon area, an angle, a bounding volume and a probed point coordinate." style="width:100%;">](https://energyflowx.com/elements/knowledge/measuring)
+- **Models and properties.** Read IFC2x3, IFC4 and IFC4x3, STEP parts as editable solids, and GLB, glTF, OBJ and STL meshes. Overlay models, browse by storey or IFC class, read property sets and quantities, and search by expressID or GlobalId.
+- **Sections and views.** Cut with section planes or a 3D box, save section views, and use standard views or an orthographic camera.
+- **Colours, notes and issues.** Colour by class, storey, MEP system, property, quantity or a list of GUIDs. Reuse colour layers, pin notes to the model, and exchange issues as BCF.
+- **Measuring.** Snap distances, areas, angles and point coordinates to the model. Click an element to read its volume. Use Metric or Imperial. Completed measurements save with the project, including their values and positions.
+- **IDS checks.** Check a model against an IDS file, or write specifications in the IDS Builder.
+- **Site and surroundings.** Set the model location, add a map and terrain, and import Overture buildings after consent. OpenStreetMap building import is switched off. Surveyed trees are available in England from Environment Agency LiDAR.
+- **Save, undo and export.** Save the study as an .efx project, with model files embedded when needed. Undo and redo changes in one history. Export quantities to CSV and geometry to GLB, OBJ or STL, take screenshots, or record the viewport.
 
-[<img src="assets/images/lens-ids-bcf.webp" alt="The IDS builder editing a specification: an entity applicability facet on IFCWALL, and a required Name attribute matching a regular expression." style="width:100%;">](https://energyflowx.com/elements/knowledge/ids-and-bcf)
+[<img src="assets/images/elements-models.webp" alt="The example café pavilion and its roof panels, with example-pavilion.ifc and 129 elements listed in the Models panel." width="1600">](https://energyflowx.com/elements/knowledge/formats)
 
-[<img src="assets/images/lens-work.webp" alt="A finding pinned to the model as an in-scene note, beside the colourise legend and the BCF issue panel it can be exported to." style="width:100%;">](https://energyflowx.com/elements/knowledge/projects-and-notes)
+The example pavilion and its 18-panel roof array share the Models inventory.
 
-The manual is published as topic pages under [`/elements/knowledge`](https://energyflowx.com/elements/knowledge).
+| Measuring | IDS check |
+|---|---|
+| [<img src="assets/images/elements-measuring.webp" alt="A cyan measurement follows the pavilion canopy edge and reads 25.200 m." width="800">](https://energyflowx.com/elements/knowledge/measuring) | [<img src="assets/images/elements-ids.webp" alt="The IDS panel reports 22 applicable windows, all passing the Name requirement." width="800">](https://energyflowx.com/elements/knowledge/ids-and-bcf) |
+| A snapped measurement along the canopy edge. | A check that each window has a Name attribute. |
+
+| Colours, notes and BCF | Surroundings |
+|---|---|
+| [<img src="assets/images/elements-colours-notes.webp" alt="The pavilion coloured by IFC class, a pinned terrace-shading note and its open BCF issue." width="800">](https://energyflowx.com/elements/knowledge/projects-and-notes) | [<img src="assets/images/elements-surroundings.webp" alt="The pavilion beside surveyed park trees and Overture buildings, with the Surrounding Buildings panel open." width="800">](https://energyflowx.com/elements/knowledge/site-context) |
+| Review terrace shading at a pinned note and export the issue as BCF. | Place the pavilion among buildings and trees from open data. |
+
+Surroundings picture: map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL), Overture Maps Foundation and its sources. LiDAR © Environment Agency copyright and/or database right 2022. All rights reserved. Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+
+The [Elements manual](https://energyflowx.com/elements/knowledge) covers each tool.
 
 ---
 
 ## 6. ELEMENTS, SUN, PV AND WIND ON YOUR MODEL
 
-On the same scene and models, **Elements** puts the building somewhere real, on a date, under a sun and in a wind. Entry is free. Measured weather and the photovoltaic yield model need a free account and run on our server. What leaves your device is listed in the [Privacy Policy](https://energyflowx.com/legal/privacy-policy).
+Use the same **Elements** scene to study sun, shadows, PV and wind. Model work and site studies are free. Weather and photovoltaic yield need a free account and run on our server. The [Privacy Policy](https://energyflowx.com/legal/privacy-policy) lists what leaves your device.
 
-- **Weather** (free account). A typical meteorological year for the site from PVGIS, or your own EPW file.
-- **Sun path, shadows and sun hours.** Live shadows through the day, sun hours on the ground and on building faces, an exposure score for PV siting, shade hours and an opt-in clear-sky irradiation, with values read at any point. A screening aid, not a check against any regulation.
-- **Photovoltaic yield** (free account). Arrays on roofs, facades or the ground, fixed or single-axis tracking with backtracking. Plane-of-array transposition (an isotropic sky or the Perez model), shading ray-traced from the scene and charged electrically by bypass-diode group, cell temperature, inverter clipping and the loss budget, then P50 and P90, LCOE, payback, NPV and IRR, with a self-shading tilt and azimuth optimiser. A screening estimate, not an energy yield assessment.
-- **Wind.** A lattice-Boltzmann flow field around the model, solved live on your GPU, with a logarithmic, a Eurocode-type or your own inlet profile. Screening for shelter and massing, not a design-grade wind study.
-- **Trees.** Partial occluders with a leaf density and a seasonal crown, placed singly, in an area or along a line.
-- **Modeler.** B-rep solids in the browser on an Open CASCADE Technology kernel: sketches, primitives, booleans, fillets, and STEP import as editable solids.
+- **Weather** (free account). Get a typical meteorological year for the site from PVGIS, or import your own EPW file.
+- **Sun path, shadows and sun hours.** Move the sun through the day. Read sun hours, shade hours and a PV-siting exposure score on the ground and building faces. An optional clear-sky irradiation study needs no weather file. These are screening aids, not checks against a regulation.
+- **Photovoltaic yield** (free account). Place arrays on roofs, facades or the ground, fixed or single-axis tracking with backtracking. Choose isotropic or Perez sky transposition. The model includes scene shading, bypass-diode groups, cell temperature, inverter clipping and system losses. Results include P50 and P90, LCOE, payback, NPV and IRR. An optimiser searches tilt and azimuth with row self-shading. This is a screening estimate, not an energy yield assessment.
+- **Wind.** Preview an experimental lattice-Boltzmann flow field around the model on your GPU. Choose a logarithmic, Eurocode-type or custom inlet profile. Use it for shelter and massing screening, not a design-grade wind study.
+- **Trees.** Partial occluders with a leaf density and a seasonal crown, placed singly, in an area or along a line. Import surveyed trees in England from Environment Agency LiDAR, or plant your own beside them.
+- **Modeler.** Draw B-rep solids with the Open CASCADE Technology kernel in the browser. Use sketches, primitives, booleans, fillets and direct face edits, or import STEP parts as editable solids.
 
-[<img src="assets/images/el-pv.webp" alt="Three photovoltaic arrays laid out on a roof and on the ground, with the yield and financial results for the selected array." style="width:100%;">](https://energyflowx.com/elements/knowledge/pv)
+| Sun hours | Cast shadows |
+|---|---|
+| [<img src="assets/images/elements-sun-hours.webp" alt="The pavilion, park ground and surveyed trees coloured by sun hours on a shared 0 to 16.5 hour scale." width="800">](https://energyflowx.com/elements/knowledge/solar) | [<img src="assets/images/elements-shadows.webp" alt="Afternoon shadows from the pavilion and surveyed trees, with the Solar Study set to 21 May 2026 at 16:00." width="800">](https://energyflowx.com/elements/knowledge/solar) |
+| Hampstead Heath, 21 June 2026, in 15-minute steps. | Hampstead Heath, 21 May 2026 at 16:00, Europe/London. |
 
-[<img src="assets/images/el-wind.webp" alt="A vertical slice through a wind field around a site, coloured by speed, with the logarithmic inlet profile plotted beside it." style="width:100%;">](https://energyflowx.com/elements/knowledge/wind)
+Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL), Overture Maps Foundation and its sources. LiDAR © Environment Agency copyright and/or database right 2022. All rights reserved. Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
 
-[<img src="assets/images/el-modeler.webp" alt="A B-rep solid being edited in the browser modeller, with live dimensions on the move being typed to an exact value." style="width:100%;">](https://energyflowx.com/elements/knowledge/modeler)
+| Photovoltaics | Wind |
+|---|---|
+| [<img src="assets/images/elements-pv.webp" alt="The selected roof array and its settings: 3 rows, 6 columns, 15-degree tilt and 180-degree azimuth." width="800">](https://energyflowx.com/elements/knowledge/pv) | [<img src="assets/images/elements-wind.webp" alt="A vertical wind-speed field and flow streaks behind the pavilion, with its roof wake and a 0 to 15 m/s legend." width="800">](https://energyflowx.com/elements/knowledge/wind) |
+| Set the roof array geometry before calculating yield. | Experimental flow preview with a 10 m/s inlet at 10 m height. |
 
-The solar results are compared with published references, and the reproduction is in [reference-comparisons](reference-comparisons).
+Wind picture: map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL), Overture Maps Foundation and its sources. LiDAR © Environment Agency copyright and/or database right 2022. All rights reserved. Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+
+| Trees | Modeler |
+|---|---|
+| [<img src="assets/images/elements-trees.webp" alt="Seven planted trees beside the pavilion: five in a row at 5 m spacing and two singles, with surveyed trees beyond them." width="800">](https://energyflowx.com/elements/knowledge/vegetation) | [<img src="assets/images/elements-modeler.webp" alt="A drawn box in front of the pavilion, with its top face selected after a 2 m pull and Push / Pull controls visible." width="800">](https://energyflowx.com/elements/knowledge/modeler) |
+| Plant a line of trees or place them one by one. | Pull a face to change the solid directly in the scene. |
+
+Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL), Overture Maps Foundation and its sources. LiDAR © Environment Agency copyright and/or database right 2022. All rights reserved. Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+
+The solar [reference comparisons](reference-comparisons/elements/solar_module) include scenes, data and scripts you can run.
 
 ---
 
@@ -315,9 +340,11 @@ The IAPWS attribution, with the full list of the IAPWS documents EnergyFlowX use
 
 **Third-party open-source software.** The browser-based Elements is built on the open-source [That Open Engine](https://github.com/ThatOpen/) BIM toolkit by That Open Company (MIT), the WebAssembly [web-ifc](https://github.com/ThatOpen/engine_web-ifc) parser (MPL-2.0), and **Three.js** (MIT). The Elements Modeler runs **Open CASCADE Technology**, the B-rep CAD kernel, compiled to WebAssembly and conveyed to the browser under LGPL-2.1 with the OCCT exception, by way of replicad-opencascadejs and opencascade.js (MIT build tooling).
 
-The **IFC, IDS and BCF standards** are maintained by [buildingSMART International](https://www.buildingsmart.org/) (BCF used under CC BY-ND 4.0). The bundled demonstration model is the **PCERT Sample Scene** (IFC 4.0.2.1), © buildingSMART International, redistributed unmodified under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). **Map data, imagery and data services.** Elements uses the third-party sources below, each under its own licence. The full list, with each licence, credit line and how it is used, is published in section A.4 of [energyflowx.com/third-party-notices.txt](https://energyflowx.com/third-party-notices.txt), generated from the same list as the privacy policy.
+The **IFC, IDS and BCF standards** are maintained by [buildingSMART International](https://www.buildingsmart.org/) (BCF used under CC BY-ND 4.0). The bundled demonstration model is our own fictional **café pavilion**, drawn for the Elements example and tutorial. It is also the model shown in the Elements pictures above.
 
-- **OpenStreetMap** map tiles, Nominatim place search, and building and tree data through the public Overpass API, © OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright).
+**Map data, imagery and data services.** Elements uses the third-party sources below, each under its own licence. The full list, with each licence, credit line and how it is used, is published in section A.4 of [energyflowx.com/third-party-notices.txt](https://energyflowx.com/third-party-notices.txt), generated from the same list as the privacy policy.
+
+- **OpenStreetMap** map tiles and Nominatim place search, © OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright). Building import through Overpass is currently switched off.
 - **Overture Maps** buildings, Overture Maps Foundation, [ODbL with CC BY 4.0 components](https://docs.overturemaps.org/attribution/).
 - **Terrain Tiles** by Mapzen, a Linux Foundation project, from the AWS Registry of Open Data, built from USGS, NOAA, Copernicus EU-DEM and further [national sources](https://github.com/tilezen/joerd/blob/master/docs/attribution.md), relayed by our server.
 - **swissALTI3D** terrain, © swisstopo, read by our server.
