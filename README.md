@@ -57,7 +57,7 @@ This repository is the public showcase of EnergyFlowX: what it does today, how t
 
 Each fluid returns a full thermodynamic and transport property set, with no constant-property shortcuts. The equations of state are reference equations from the published literature, and every calculator states its validity range.
 
-[<img src="assets/images/natural-gas.png" alt="Natural Gas properties calculator" style="width:100%;">](https://energyflowx.com/fluid-properties/natural-gas/natural-gas)
+[<img src="assets/images/natural-gas.webp" alt="Natural Gas properties calculator" style="width:100%;">](https://energyflowx.com/fluid-properties/natural-gas/natural-gas)
 
 | Group | Fluids | Model | Access |
 |---|---|---|---|
@@ -114,7 +114,7 @@ The process calculators use real humid-air thermodynamics, not constant-property
 
 **Duct Sizing** and **Pipe Sizing** (both free) share one multi-criteria sizing engine over real fluid properties and real products.
 
-[<img src="assets/images/hydraulics-ducts.png" alt="Duct sizing calculator with heatmap" style="width:100%;">](https://energyflowx.com/hydraulics/duct-sizing-calculator)
+[<img src="assets/images/hydraulics-ducts.webp" alt="Duct sizing calculator with the grid of passing sizes" style="width:100%;">](https://energyflowx.com/hydraulics/duct-sizing-calculator)
 
 - Circular and rectangular sections, flow velocity and Reynolds number, linear pressure loss and linear resistance.
 - The Colebrook-White friction factor, solved iteratively, and local losses through loss coefficients (ζ).
@@ -234,7 +234,7 @@ The twelve free tools are read-only and idempotent. Inputs carry their units as 
 
 ## 8. TABLES, KNOWLEDGE AND COMPARISONS
 
-[<img src="assets/images/table-generation-feature.png" alt="Property table generation" style="width:100%;">](https://energyflowx.com)
+[<img src="assets/images/table-generation-feature.webp" alt="Property table generation" style="width:100%;">](https://energyflowx.com)
 
 - **Property tables** (free account). Any supported fluid tabulated over a varying parameter, with fixed parameters held constant, selectable columns and significant digits, exported to CSV. The 14 fluids with a vapour-liquid dome also tabulate their saturation line, by temperature or by pressure, with both phases and the latent heat on every row. A second range over a fixed input makes a grid of up to 10 tables and 500 states, exported as one CSV.
 - **Knowledge base.** Every calculator has a documentation page: the physical model, how to drive the calculator, identity and safety data, validity ranges and a cited sources panel. The whole set is at [energyflowx.com/knowledge](https://energyflowx.com/knowledge), and longer pieces are at [energyflowx.com/articles](https://energyflowx.com/articles).
