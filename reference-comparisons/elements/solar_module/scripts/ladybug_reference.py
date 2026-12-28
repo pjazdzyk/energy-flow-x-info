@@ -1,7 +1,7 @@
 """
 Ladybug Tools reference: direct sun-hours on the comparison test box.
 
-Computes the reference values for the IFC Lens vs Ladybug comparison documented
+Computes the reference values for the Elements vs Ladybug comparison documented
 in ../README.md, using the Ladybug Tools Python library (`ladybug`, AGPL-3.0) and
 its Sunpath routine for the sun positions. Opaque-box shadowing is a ray /
 axis-aligned-box intersection (sun vectors from Sunpath plus geometric

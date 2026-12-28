@@ -1,9 +1,9 @@
 """
-Generate the georeferenced IFC test box for the IFC Lens vs Ladybug comparison.
+Generate the georeferenced IFC test box for the Elements vs Ladybug comparison.
 
 One opaque rectangular box, X[-10,10] Y[-5,5] Z[0,15] (metres), on an IfcSite
-georeferenced to Warsaw (52.23N, 21.01E) with true north = +Y. Load it into IFC
-Lens (the Solar tool reads the site lat/lon). The Ladybug reference script
+georeferenced to Warsaw (52.23N, 21.01E) with true north = +Y. Load it into
+Elements (the Solar tool reads the site lat/lon). The Ladybug reference script
 models the same box itself.
 
 Run (after `pip install ifcopenshell`):
