@@ -143,18 +143,18 @@ Start with your own model, open the ready-made café pavilion scene, or follow t
 - **Site and surroundings.** Set the model location, add a map and terrain, and import Overture buildings after consent. OpenStreetMap building import is switched off. Surveyed trees are available in England from Environment Agency LiDAR.
 - **Save, undo and export.** Save the study as an .efx project, with model files embedded when needed. Undo and redo changes in one history. Export quantities to CSV and geometry to GLB, OBJ or STL, take screenshots, or record the viewport.
 
-[<img src="assets/images/elements-models.webp" alt="The example café pavilion and its roof panels, with example-pavilion.ifc and 129 elements listed in the Models panel." width="1600">](https://energyflowx.com/elements/knowledge/formats)
+[<img src="assets/images/elements-models.webp" alt="The example café pavilion and its roof panels, with example-pavilion.ifc and 129 elements listed in the Models panel." width="1600">](assets/images/elements-models.webp)
 
-The example pavilion and its 18-panel roof array share the Models inventory.
+The example pavilion and its 18-panel roof array share the [Models inventory](https://energyflowx.com/elements/knowledge/formats). Select a picture to open it at full size.
 
-| Measuring | IDS check |
+| [Measuring](https://energyflowx.com/elements/knowledge/measuring) | [IDS check](https://energyflowx.com/elements/knowledge/ids-and-bcf) |
 |---|---|
-| [<img src="assets/images/elements-measuring.webp" alt="A cyan measurement follows the pavilion canopy edge and reads 25.200 m." width="800">](https://energyflowx.com/elements/knowledge/measuring) | [<img src="assets/images/elements-ids.webp" alt="The IDS panel reports 22 applicable windows, all passing the Name requirement." width="800">](https://energyflowx.com/elements/knowledge/ids-and-bcf) |
+| [<img src="assets/images/elements-measuring.webp" alt="A cyan measurement follows the pavilion canopy edge and reads 25.200 m." width="800">](assets/images/elements-measuring.webp) | [<img src="assets/images/elements-ids.webp" alt="The IDS panel reports 22 applicable windows, all passing the Name requirement." width="800">](assets/images/elements-ids.webp) |
 | A snapped measurement along the canopy edge. | A check that each window has a Name attribute. |
 
-| Colours, notes and BCF | Surroundings |
+| [Colours, notes and BCF](https://energyflowx.com/elements/knowledge/projects-and-notes) | [Surroundings](https://energyflowx.com/elements/knowledge/site-context) |
 |---|---|
-| [<img src="assets/images/elements-colours-notes.webp" alt="The pavilion coloured by IFC class, a pinned terrace-shading note and its open BCF issue." width="800">](https://energyflowx.com/elements/knowledge/projects-and-notes) | [<img src="assets/images/elements-surroundings.webp" alt="The pavilion beside surveyed park trees and Overture buildings, with the Surrounding Buildings panel open." width="800">](https://energyflowx.com/elements/knowledge/site-context) |
+| [<img src="assets/images/elements-colours-notes.webp" alt="The pavilion coloured by IFC class, a pinned terrace-shading note and its open BCF issue." width="800">](assets/images/elements-colours-notes.webp) | [<img src="assets/images/elements-surroundings.webp" alt="The pavilion beside surveyed park trees and Overture buildings, with the Surrounding Buildings panel open." width="800">](assets/images/elements-surroundings.webp) |
 | Review terrace shading at a pinned note and export the issue as BCF. | Place the pavilion among buildings and trees from open data. |
 
 Surroundings picture: map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL), Overture Maps Foundation and its sources. LiDAR © Environment Agency copyright and/or database right 2022. All rights reserved. Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
@@ -174,23 +174,25 @@ Use the same **Elements** scene to study sun, shadows, PV and wind. Model work a
 - **Trees.** Partial occluders with a leaf density and a seasonal crown, placed singly, in an area or along a line. Import surveyed trees in England from Environment Agency LiDAR, or plant your own beside them.
 - **Modeler.** Draw B-rep solids with the Open CASCADE Technology kernel in the browser. Use sketches, primitives, booleans, fillets and direct face edits, or import STEP parts as editable solids.
 
-| Sun hours | Cast shadows |
+Select a picture to open it at full size.
+
+| [Sun hours](https://energyflowx.com/elements/knowledge/solar) | [Cast shadows](https://energyflowx.com/elements/knowledge/solar) |
 |---|---|
-| [<img src="assets/images/elements-sun-hours.webp" alt="The pavilion, park ground and surveyed trees coloured by sun hours on a shared 0 to 16.5 hour scale." width="800">](https://energyflowx.com/elements/knowledge/solar) | [<img src="assets/images/elements-shadows.webp" alt="Afternoon shadows from the pavilion and surveyed trees, with the Solar Study set to 21 May 2026 at 16:00." width="800">](https://energyflowx.com/elements/knowledge/solar) |
+| [<img src="assets/images/elements-sun-hours.webp" alt="The pavilion, park ground and surveyed trees coloured by sun hours on a shared 0 to 16.5 hour scale." width="800">](assets/images/elements-sun-hours.webp) | [<img src="assets/images/elements-shadows.webp" alt="Afternoon shadows from the pavilion and surveyed trees, with the Solar Study set to 21 May 2026 at 16:00." width="800">](assets/images/elements-shadows.webp) |
 | Hampstead Heath, 21 June 2026, in 15-minute steps. | Hampstead Heath, 21 May 2026 at 16:00, Europe/London. |
 
 Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL), Overture Maps Foundation and its sources. LiDAR © Environment Agency copyright and/or database right 2022. All rights reserved. Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
 
-| Photovoltaics | Wind |
+| [Photovoltaics](https://energyflowx.com/elements/knowledge/pv) | [Wind](https://energyflowx.com/elements/knowledge/wind) |
 |---|---|
-| [<img src="assets/images/elements-pv.webp" alt="The selected roof array and its settings: 3 rows, 6 columns, 15-degree tilt and 180-degree azimuth." width="800">](https://energyflowx.com/elements/knowledge/pv) | [<img src="assets/images/elements-wind.webp" alt="A vertical wind-speed field and flow streaks behind the pavilion, with its roof wake and a 0 to 15 m/s legend." width="800">](https://energyflowx.com/elements/knowledge/wind) |
+| [<img src="assets/images/elements-pv.webp" alt="The selected roof array and its settings: 3 rows, 6 columns, 15-degree tilt and 180-degree azimuth." width="800">](assets/images/elements-pv.webp) | [<img src="assets/images/elements-wind.webp" alt="A vertical wind-speed field and flow streaks behind the pavilion, with its roof wake and a 0 to 15 m/s legend." width="800">](assets/images/elements-wind.webp) |
 | Set the roof array geometry before calculating yield. | Experimental flow preview with a 10 m/s inlet at 10 m height. |
 
 Wind picture: map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL), Overture Maps Foundation and its sources. LiDAR © Environment Agency copyright and/or database right 2022. All rights reserved. Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
 
-| Trees | Modeler |
+| [Trees](https://energyflowx.com/elements/knowledge/vegetation) | [Modeler](https://energyflowx.com/elements/knowledge/modeler) |
 |---|---|
-| [<img src="assets/images/elements-trees.webp" alt="Seven planted trees beside the pavilion: five in a row at 5 m spacing and two singles, with surveyed trees beyond them." width="800">](https://energyflowx.com/elements/knowledge/vegetation) | [<img src="assets/images/elements-modeler.webp" alt="A drawn box in front of the pavilion, with its top face selected after a 2 m pull and Push / Pull controls visible." width="800">](https://energyflowx.com/elements/knowledge/modeler) |
+| [<img src="assets/images/elements-trees.webp" alt="Seven planted trees beside the pavilion: five in a row at 5 m spacing and two singles, with surveyed trees beyond them." width="800">](assets/images/elements-trees.webp) | [<img src="assets/images/elements-modeler.webp" alt="A drawn box in front of the pavilion, with its top face selected after a 2 m pull and Push / Pull controls visible." width="800">](assets/images/elements-modeler.webp) |
 | Plant a line of trees or place them one by one. | Pull a face to change the solid directly in the scene. |
 
 Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL), Overture Maps Foundation and its sources. LiDAR © Environment Agency copyright and/or database right 2022. All rights reserved. Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
@@ -273,11 +275,8 @@ EnergyFlowX runs on a family of engineering libraries written from scratch for t
 | Library | Role | Availability |
 |---|---|---|
 | **[Unitility](https://github.com/pjazdzyk/unitility)** | Typed physical quantities and units (`Temperature`, `Pressure`, `MassFlow` and more) with type-checked conversion. | **Open source** |
-| **numenor-math** | Root-finders, line search, fixed-point iteration and sparse linear algebra. | Private |
-| **eos-engine** | The fluid domain: a multiparameter Helmholtz equation-of-state kernel and one pack per fluid family. | Private |
-| **flow-symphony** | A domain-generic pipe-network solver for incompressible and compressible fluids, with an energy equation through the network. | Private |
-| **hvac-engine-pro** | The HVAC process engine over that fluid domain. | Private |
-| **solar-engine** | Terrestrial solar and photovoltaic physics, from clear-sky irradiance to finance. | Private |
+| **energy-flow-x-math** | Root-finders, line searches, fixed-point iteration, dense and sparse linear algebra, interpolation and ODE integration. | Private |
+| **energy-flow-x-physics** | Fluid properties, solids, pipe-network solving, HVAC processes and solar physics in plain Java modules. | Private |
 
 Each is plain Java with no framework dependency, so the physics stays testable and embeddable. The web front end is a Vue 3 and Quasar application, and the calculation service is a Spring Boot service with a hexagonal architecture.
 
